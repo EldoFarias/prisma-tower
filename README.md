@@ -32,3 +32,9 @@ Configure em *Settings → Secrets and variables → Actions*:
 |---|---|
 | `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD`, `KEY_ALIAS`, `KEY_PASSWORD` | Assinar o AAB de produção |
 | `ADMOB_APP_ID`, `ADMOB_BANNER_ID`, `ADMOB_INTERSTITIAL_ID`, `ADMOB_REWARDED_ID` | IDs reais do AdMob |
+
+## Licença
+
+[MIT](LICENSE): você pode usar, modificar e distribuir o código, mantendo o crédito. O nome do jogo e o ícone identificam a versão oficial na loja; para publicar uma versão sua, use outro nome e outro ícone.
+
+Feito por [Eldo Farias](https://github.com/EldoFarias).
