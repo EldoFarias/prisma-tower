@@ -1,5 +1,7 @@
 # Prisma Tower
 
+[![Build Android](https://github.com/EldoFarias/prisma-tower/actions/workflows/android.yml/badge.svg)](https://github.com/EldoFarias/prisma-tower/actions/workflows/android.yml) [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-1b2446)](LICENSE) ![Android 7.0 ou superior](https://img.shields.io/badge/Android-7.0%2B-3DDC84?logo=android&logoColor=white) ![Kotlin e Jetpack Compose](https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?logo=kotlin&logoColor=white)
+
 Jogo casual 3D para Android no estilo "Helix": gire a torre arrastando o dedo e faça a bola quicar
 anel por anel até o fundo, sem tocar nas partes vermelhas. Kotlin + Jetpack Compose + OpenGL ES 3.0
 (sem engine), monetizado só com AdMob, publicado só na Play Store.
